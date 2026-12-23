@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctors - Healthcare Appointment Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Healthcare Appointment Platform</h1>
+      <nav><a href="index.html">Home</a> | <strong>Doctors</strong> | <a href="booking.html">Book Appointment</a> | <a href="dashboard.html">Dashboard</a> | <a href="login.html">Login</a> | <a href="signup.html">Sign Up</a></nav>
+    </header>
+    <main>
+      <h2>Doctor Directory</h2>
+      <div class="card">
+        <label for="search-box"><strong>Search by name or speciality</strong></label>
+        <input id="search-box" class="input" type="text" placeholder="e.g. Cardiology, Dr. Amit..." />
+      </div>
+      <div id="doctor-list"><div class="alert">Loading mock doctors...</div></div>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

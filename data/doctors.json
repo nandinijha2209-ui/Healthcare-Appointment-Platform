@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Amit Sharma",
+    "speciality": "General Medicine",
+    "fee": 500,
+    "availability": "Mon - Fri, 10:00 AM - 2:00 PM"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Priya Nair",
+    "speciality": "Pediatrics",
+    "fee": 600,
+    "availability": "Mon - Sat, 9:30 AM - 1:30 PM"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Rohan Mehta",
+    "speciality": "Dermatology",
+    "fee": 700,
+    "availability": "Tue - Sat, 11:00 AM - 4:00 PM"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Sneha Kulkarni",
+    "speciality": "Cardiology",
+    "fee": 1000,
+    "availability": "Mon, Wed, Fri, 4:00 PM - 7:00 PM"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Vikram Patel",
+    "speciality": "Orthopedics",
+    "fee": 800,
+    "availability": "Mon - Fri, 3:00 PM - 6:30 PM"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Ananya Das",
+    "speciality": "Gynecology",
+    "fee": 750,
+    "availability": "Mon - Sat, 10:00 AM - 3:00 PM"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Rajesh Verma",
+    "speciality": "ENT",
+    "fee": 550,
+    "availability": "Tue - Sat, 9:00 AM - 1:00 PM"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Kavita Iyer",
+    "speciality": "Ophthalmology",
+    "fee": 650,
+    "availability": "Mon - Fri, 10:30 AM - 4:30 PM"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Arjun Reddy",
+    "speciality": "Neurology",
+    "fee": 1100,
+    "availability": "Tue, Thu, Sat, 2:00 PM - 6:00 PM"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Neha Gupta",
+    "speciality": "Psychiatry",
+    "fee": 900,
+    "availability": "Mon - Fri, 11:00 AM - 5:00 PM"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Suresh Menon",
+    "speciality": "General Medicine",
+    "fee": 450,
+    "availability": "Mon - Sat, 8:30 AM - 12:30 PM"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Pooja Joshi",
+    "speciality": "Dentistry",
+    "fee": 500,
+    "availability": "Mon - Sat, 10:00 AM - 6:00 PM"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Karan Malhotra",
+    "speciality": "Pulmonology",
+    "fee": 850,
+    "availability": "Mon, Wed, Fri, 10:00 AM - 2:00 PM"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Meera Krishnan",
+    "speciality": "Endocrinology",
+    "fee": 950,
+    "availability": "Tue - Fri, 3:00 PM - 6:00 PM"
+  },
+  {
+    "id": 15,
+    "name": "Dr. Deepak Rao",
+    "speciality": "Gastroenterology",
+    "fee": 900,
+    "availability": "Mon - Thu, 11:00 AM - 3:00 PM"
+  },
+  {
+    "id": 16,
+    "name": "Dr. Ritika Sen",
+    "speciality": "Pediatrics",
+    "fee": 600,
+    "availability": "Tue - Sat, 4:00 PM - 7:30 PM"
+  },
+  {
+    "id": 17,
+    "name": "Dr. Manish Tiwari",
+    "speciality": "Urology",
+    "fee": 850,
+    "availability": "Mon, Wed, Sat, 10:00 AM - 2:00 PM"
+  },
+  {
+    "id": 18,
+    "name": "Dr. Shalini Bose",
+    "speciality": "Dermatology",
+    "fee": 750,
+    "availability": "Mon - Fri, 2:00 PM - 6:00 PM"
+  },
+  {
+    "id": 19,
+    "name": "Dr. Nikhil Jain",
+    "speciality": "Orthopedics",
+    "fee": 800,
+    "availability": "Tue - Sat, 10:00 AM - 1:30 PM"
+  },
+  {
+    "id": 20,
+    "name": "Dr. Divya Kapoor",
+    "speciality": "Gynecology",
+    "fee": 700,
+    "availability": "Mon - Fri, 9:30 AM - 1:00 PM"
+  },
+  {
+    "id": 21,
+    "name": "Dr. Siddharth Roy",
+    "speciality": "Cardiology",
+    "fee": 1050,
+    "availability": "Tue, Thu, 4:00 PM - 7:00 PM"
+  },
+  {
+    "id": 22,
+    "name": "Dr. Aarti Mishra",
+    "speciality": "Physiotherapy",
+    "fee": 500,
+    "availability": "Mon - Sat, 9:00 AM - 5:00 PM"
+  }
+]

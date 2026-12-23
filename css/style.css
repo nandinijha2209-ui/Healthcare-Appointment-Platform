@@ -1,0 +1,27 @@
+/* Stage 2 Minimal Design System */
+:root {
+  --primary: #1F4E78;
+  --secondary: #2E5C8A;
+  --white: #FFFFFF;
+  --bg: #F4F6F9;
+  --border: #D0D7DE;
+  --text: #1F2933;
+  --font: Helvetica, Arial, sans-serif;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); padding: var(--space-md); line-height: 1.5; }
+.container { max-width: 960px; margin: 0 auto; }
+header { margin-bottom: var(--space-lg); }
+header h1 { color: var(--primary); margin-bottom: var(--space-sm); }
+nav a { color: var(--secondary); text-decoration: none; }
+h2 { margin-bottom: var(--space-md); }
+.card { background: var(--white); border: 1px solid var(--border); padding: var(--space-md); margin-bottom: var(--space-md); }
+.btn-primary { background: var(--primary); color: var(--white); border: none; padding: var(--space-sm) var(--space-md); cursor: pointer; text-decoration: none; display: inline-block; }
+.btn-primary:hover { background: var(--secondary); }
+.btn-secondary { background: var(--white); color: var(--secondary); border: 1px solid var(--secondary); padding: var(--space-sm) var(--space-md); cursor: pointer; text-decoration: none; display: inline-block; }
+.input { width: 100%; padding: var(--space-sm) var(--space-md); border: 1px solid var(--border); margin: var(--space-sm) 0 var(--space-md); }
+.alert { padding: var(--space-sm) var(--space-md); margin-bottom: var(--space-md); border-left: 4px solid var(--primary); background: var(--white); }
