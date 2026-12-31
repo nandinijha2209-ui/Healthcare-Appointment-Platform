@@ -42,7 +42,7 @@ Healthcare-Appointment-Platform/
 ## Setup Steps
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/nandinijha2209-ui/Healthcare-Appointment-Platform>
    cd Healthcare-Appointment-Platform
    ```
 2. Switch to the `develop` branch for daily work:
